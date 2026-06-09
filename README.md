@@ -1,0 +1,1 @@
+server run : python -m uv run uvicorn main:app --reload 
